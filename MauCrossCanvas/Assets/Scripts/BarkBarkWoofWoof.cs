@@ -10,13 +10,15 @@ public class BarkBarkWoofWoof : MonoBehaviour
     [Header("Charge")]
     public float chargeRange = 5f;
     public float chargeSpeed = 7f;
-    public float chargeDuration = 1.0f;
+    public float chargeDuration = 5.0f;   // max charge time (safety cap)
+    public float overshootTime = 1.5f;    // how long to keep running after passing the player
     public float chargeCooldown = 2.0f;
 
     private Transform player;
     private bool isCharging = false;
     private float chargeEndTime = 0f;
     private float nextChargeTime = 0f;
+    private float overshootEndTime = -1f;
 
     void Start()
     {
@@ -42,10 +44,17 @@ public class BarkBarkWoofWoof : MonoBehaviour
 
         TryStartCharge();
 
-        // Stop charging when time runs out
-        if (isCharging && Time.time >= chargeEndTime)
+        if (isCharging)
         {
-            StopCharge();
+            // Has the wolf run past the player?
+            bool playerBehind = (player.position.x - transform.position.x) * direction < 0;
+
+            if (playerBehind && overshootEndTime < 0f)
+                overshootEndTime = Time.time + overshootTime;
+
+            // Turn around after overshooting, or when the safety cap runs out
+            if ((overshootEndTime >= 0f && Time.time >= overshootEndTime) || Time.time >= chargeEndTime)
+                StopCharge(true);
         }
 
         float speed = isCharging ? chargeSpeed : moveSpeed;
@@ -62,22 +71,27 @@ public class BarkBarkWoofWoof : MonoBehaviour
         if (distance <= chargeRange && playerInFront)
         {
             isCharging = true;
+            overshootEndTime = -1f;
             chargeEndTime = Time.time + chargeDuration;
         }
     }
 
-    void StopCharge()
+    void StopCharge(bool turnToPlayer)
     {
         isCharging = false;
+        overshootEndTime = -1f;
         nextChargeTime = Time.time + chargeCooldown;
+
+        if (turnToPlayer && player != null)
+            goLeft = player.position.x < transform.position.x;
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("EnemyCollider") || other.CompareTag("Enemy") || other.CompareTag("Player"))
+        if (other.CompareTag("EnemyCollider") || other.CompareTag("Enemy"))
         {
             goLeft = !goLeft;
-            if (isCharging) StopCharge();
+            if (isCharging) StopCharge(false);
         }
     }
 
@@ -86,7 +100,7 @@ public class BarkBarkWoofWoof : MonoBehaviour
         if (other.gameObject.CompareTag("EnemyCollider") || other.gameObject.CompareTag("Enemy"))
         {
             goLeft = !goLeft;
-            if (isCharging) StopCharge();
+            if (isCharging) StopCharge(false);
         }
     }
 }

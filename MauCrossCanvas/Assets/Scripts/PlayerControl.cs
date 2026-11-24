@@ -35,12 +35,12 @@ public class PlayerControl : MonoBehaviour
     bool isDashing;
     [Header("Climb Settings")]
     public float wallJumpForceX = 11f;
-    public float wallJumpForceY = 13f;
+    public float wallJumpForceY = 40f;   // set this close to your jumpForce
     public float wallJumpDuration = 0.18f;
     public Transform wallCheck;
     public float wallRad;
     public float wallTime;
-    public float wallSlideSpeed = 2f;
+    public float wallSlideSpeed = 2f;    // fall speed while on a wall
 
     [Header("Input Actions")]
     public InputActionReference playerMove;
@@ -71,6 +71,9 @@ public class PlayerControl : MonoBehaviour
             return;
         }
 
+        // read input first so everything below uses this frame's value
+        directionP = playerMove.action.ReadValue<Vector2>();
+
         if (jumpCount < 1)
         {
             canDoubleJump = true;
@@ -94,7 +97,6 @@ public class PlayerControl : MonoBehaviour
 
         if (!isClimbing) Flip();
         ApplyVariableGravity();
-        directionP = playerMove.action.ReadValue<Vector2>();
     }
 
     private void FixedUpdate()
@@ -102,15 +104,21 @@ public class PlayerControl : MonoBehaviour
         // don't steer for a moment after a wall jump
         if (!isWallJumping)
         {
-            rb.linearVelocity = new Vector2(directionP.x * moveSpeed, rb.linearVelocityY);
+            float xVel = directionP.x * moveSpeed;
+
+            // pushing into the wall: no sideways force, so friction can't hold you up
+            bool holdingTowardWall = Mathf.Abs(directionP.x) > 0.1f && Mathf.Sign(directionP.x) == facingDirection;
+            if (isClimbing && holdingTowardWall) xVel = 0f;
+
+            rb.linearVelocity = new Vector2(xVel, rb.linearVelocityY);
         }
         if (isDashing)
         {
             rb.linearVelocity = new Vector2(dashPower * facingDirection, 0f);
         }
 
-        // wall slide: don't fall faster than wallSlideSpeed
-        if (isClimbing && rb.linearVelocityY < -wallSlideSpeed)
+        // on a wall: always fall slowly, held or not
+        if (isClimbing && !isWallJumping && !isDashing && rb.linearVelocityY <= 0f)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocityX, -wallSlideSpeed);
         }
@@ -190,7 +198,12 @@ public class PlayerControl : MonoBehaviour
     IEnumerator WallJump()
     {
         isWallJumping = true;
+
+        // push away from the wall and up, and face away from the wall right away
         rb.linearVelocity = new Vector2(wallJumpForceX * -facingDirection, wallJumpForceY);
+        facingDirection = -facingDirection;
+        transform.localScale = new Vector2(startingScale.x * facingDirection, startingScale.y);
+
         yield return new WaitForSeconds(wallJumpDuration);
         isWallJumping = false;
     }
