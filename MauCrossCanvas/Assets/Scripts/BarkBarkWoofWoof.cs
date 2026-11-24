@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class BarkBarkWoofWoof : MonoBehaviour
@@ -19,6 +20,8 @@ public class BarkBarkWoofWoof : MonoBehaviour
     private float chargeEndTime = 0f;
     private float nextChargeTime = 0f;
     private float overshootEndTime = -1f;
+    bool playerInFront;
+    public float whatISay;
 
     void Start()
     {
@@ -30,6 +33,7 @@ public class BarkBarkWoofWoof : MonoBehaviour
 
     void Update()
     {
+        playerInFront = (player.position.x - transform.position.x) * direction > 0;
         // Set facing direction
         if (goLeft)
         {
@@ -56,6 +60,12 @@ public class BarkBarkWoofWoof : MonoBehaviour
             if ((overshootEndTime >= 0f && Time.time >= overshootEndTime) || Time.time >= chargeEndTime)
                 StopCharge(true);
         }
+        //Check if the wolf is still charging but the player has jumped over, this check works
+        else if (isCharging && !playerInFront)
+        {
+            StartCoroutine(WoofWait());
+
+        }
 
         float speed = isCharging ? chargeSpeed : moveSpeed;
         transform.Translate(new Vector2(direction, 0) * speed * Time.deltaTime);
@@ -66,18 +76,20 @@ public class BarkBarkWoofWoof : MonoBehaviour
         if (isCharging || player == null || Time.time < nextChargeTime) return;
 
         float distance = Vector2.Distance(transform.position, player.position);
-        bool playerInFront = (player.position.x - transform.position.x) * direction > 0;
+        
 
         if (distance <= chargeRange && playerInFront)
         {
             isCharging = true;
             overshootEndTime = -1f;
             chargeEndTime = Time.time + chargeDuration;
+            
         }
     }
 
     void StopCharge(bool turnToPlayer)
     {
+        
         isCharging = false;
         overshootEndTime = -1f;
         nextChargeTime = Time.time + chargeCooldown;
@@ -90,6 +102,7 @@ public class BarkBarkWoofWoof : MonoBehaviour
     {
         if (other.CompareTag("EnemyCollider") || other.CompareTag("Enemy"))
         {
+            Debug.Log("Trigger");
             goLeft = !goLeft;
             if (isCharging) StopCharge(false);
         }
@@ -99,8 +112,18 @@ public class BarkBarkWoofWoof : MonoBehaviour
     {
         if (other.gameObject.CompareTag("EnemyCollider") || other.gameObject.CompareTag("Enemy"))
         {
+            Debug.Log("Collision");
             goLeft = !goLeft;
             if (isCharging) StopCharge(false);
         }
+    }
+    //have the wolf keep charging for a set amount of time before turning around, currently doesn't work properly
+    IEnumerator WoofWait()
+    {
+        Debug.Log("Coroutune");
+        yield return new WaitForSeconds(whatISay);
+        goLeft = !goLeft;
+        StopCharge();
+        
     }
 }
