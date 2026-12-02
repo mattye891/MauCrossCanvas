@@ -123,7 +123,7 @@ public class BarkBarkWoofWoof : MonoBehaviour
         Debug.Log("Coroutune");
         yield return new WaitForSeconds(whatISay);
         goLeft = !goLeft;
-        StopCharge();
+        StopCharge(true);
         
     }
 }

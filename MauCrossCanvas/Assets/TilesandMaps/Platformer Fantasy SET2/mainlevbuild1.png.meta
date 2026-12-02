@@ -1,0 +1,2509 @@
+fileFormatVersion: 2
+guid: 0c0780f525773b0478e140b0748d1c3d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8224873446314765857
+    second: mainlevbuild1_0
+  - first:
+      213: 3962992194553633014
+    second: mainlevbuild1_1
+  - first:
+      213: -5175214075014505985
+    second: mainlevbuild1_2
+  - first:
+      213: -4690662827348338922
+    second: mainlevbuild1_3
+  - first:
+      213: 3573251421581278946
+    second: mainlevbuild1_4
+  - first:
+      213: 8163787247754547578
+    second: mainlevbuild1_5
+  - first:
+      213: -2411906668900704384
+    second: mainlevbuild1_6
+  - first:
+      213: -6882675428955405586
+    second: mainlevbuild1_7
+  - first:
+      213: 7840941016439036546
+    second: mainlevbuild1_8
+  - first:
+      213: 7489088004775349355
+    second: mainlevbuild1_9
+  - first:
+      213: -1783319862258911117
+    second: mainlevbuild1_10
+  - first:
+      213: -1043261674620034403
+    second: mainlevbuild1_11
+  - first:
+      213: 9003080819569024379
+    second: mainlevbuild1_12
+  - first:
+      213: 4474501997328955467
+    second: mainlevbuild1_13
+  - first:
+      213: -5465849244623227123
+    second: mainlevbuild1_14
+  - first:
+      213: -6699438039156357829
+    second: mainlevbuild1_15
+  - first:
+      213: -1289672960128643814
+    second: mainlevbuild1_16
+  - first:
+      213: 5328968654078323019
+    second: mainlevbuild1_17
+  - first:
+      213: -6965982752565571980
+    second: mainlevbuild1_18
+  - first:
+      213: -7802133500763449377
+    second: mainlevbuild1_19
+  - first:
+      213: -8645925880319403186
+    second: mainlevbuild1_20
+  - first:
+      213: 8116960704918645066
+    second: mainlevbuild1_21
+  - first:
+      213: 8356917752968796761
+    second: mainlevbuild1_22
+  - first:
+      213: -2158330705275833932
+    second: mainlevbuild1_23
+  - first:
+      213: 2232616520046232198
+    second: mainlevbuild1_24
+  - first:
+      213: 8338834861328375387
+    second: mainlevbuild1_25
+  - first:
+      213: -5080079831221375690
+    second: mainlevbuild1_26
+  - first:
+      213: -9183699667412771035
+    second: mainlevbuild1_27
+  - first:
+      213: 7656493387651154869
+    second: mainlevbuild1_28
+  - first:
+      213: 3874449547253454237
+    second: mainlevbuild1_29
+  - first:
+      213: -8621577359227671820
+    second: mainlevbuild1_30
+  - first:
+      213: -182829099086589242
+    second: mainlevbuild1_31
+  - first:
+      213: -8432553994636247972
+    second: mainlevbuild1_32
+  - first:
+      213: 8036198613790433590
+    second: mainlevbuild1_33
+  - first:
+      213: -4718034791570675700
+    second: mainlevbuild1_34
+  - first:
+      213: -2416348303321281785
+    second: mainlevbuild1_35
+  - first:
+      213: -7579075450122222882
+    second: mainlevbuild1_36
+  - first:
+      213: 7390640338831573454
+    second: mainlevbuild1_37
+  - first:
+      213: 5167424250681786455
+    second: mainlevbuild1_38
+  - first:
+      213: 2795912381349008478
+    second: mainlevbuild1_39
+  - first:
+      213: 5225463841674647403
+    second: mainlevbuild1_40
+  - first:
+      213: 9035287829898132973
+    second: mainlevbuild1_41
+  - first:
+      213: -3374903792699816600
+    second: mainlevbuild1_42
+  - first:
+      213: 701972829152356081
+    second: mainlevbuild1_43
+  - first:
+      213: 6750332412297727242
+    second: mainlevbuild1_44
+  - first:
+      213: 9156988658385560547
+    second: mainlevbuild1_45
+  - first:
+      213: -5571632845010877975
+    second: mainlevbuild1_46
+  - first:
+      213: -6109596558596007287
+    second: mainlevbuild1_47
+  - first:
+      213: -5653457365736862649
+    second: mainlevbuild1_48
+  - first:
+      213: 7896208078869771042
+    second: mainlevbuild1_49
+  - first:
+      213: 1687577208922754775
+    second: mainlevbuild1_50
+  - first:
+      213: 7145779093901388993
+    second: mainlevbuild1_51
+  - first:
+      213: 1019074787497512806
+    second: mainlevbuild1_52
+  - first:
+      213: -6002065581239874773
+    second: mainlevbuild1_53
+  - first:
+      213: -7742130224057453156
+    second: mainlevbuild1_54
+  - first:
+      213: 8334483049194072825
+    second: mainlevbuild1_55
+  - first:
+      213: -710309358889629012
+    second: mainlevbuild1_56
+  - first:
+      213: 5000624515639730742
+    second: mainlevbuild1_57
+  - first:
+      213: 2543200975960281816
+    second: mainlevbuild1_58
+  - first:
+      213: -7206766485289316047
+    second: mainlevbuild1_59
+  - first:
+      213: -5293177448522660552
+    second: mainlevbuild1_60
+  - first:
+      213: -2868770422907116993
+    second: mainlevbuild1_61
+  - first:
+      213: -8831618638016616341
+    second: mainlevbuild1_62
+  - first:
+      213: -6100112823796859434
+    second: mainlevbuild1_63
+  - first:
+      213: -1250163068775950133
+    second: mainlevbuild1_64
+  - first:
+      213: 65479846667848133
+    second: mainlevbuild1_65
+  - first:
+      213: 4893087704434533230
+    second: mainlevbuild1_66
+  - first:
+      213: -3123436212671248677
+    second: mainlevbuild1_67
+  - first:
+      213: 6746537480003626029
+    second: mainlevbuild1_68
+  - first:
+      213: 4132395540410955275
+    second: mainlevbuild1_69
+  - first:
+      213: 8533602336913921390
+    second: mainlevbuild1_70
+  - first:
+      213: 1807370257449769483
+    second: mainlevbuild1_71
+  - first:
+      213: -2570559640254559088
+    second: mainlevbuild1_72
+  - first:
+      213: 8970808954499181171
+    second: mainlevbuild1_73
+  - first:
+      213: 5635749322901197306
+    second: mainlevbuild1_74
+  - first:
+      213: -608370358081837366
+    second: mainlevbuild1_75
+  - first:
+      213: 1213022999564594131
+    second: mainlevbuild1_76
+  - first:
+      213: -1032963983422434699
+    second: mainlevbuild1_77
+  - first:
+      213: 4641897304994898793
+    second: mainlevbuild1_78
+  - first:
+      213: -9196947196359021435
+    second: mainlevbuild1_79
+  - first:
+      213: -6010737258571906567
+    second: mainlevbuild1_80
+  - first:
+      213: -3220180232388342416
+    second: mainlevbuild1_81
+  - first:
+      213: 5778665960830469961
+    second: mainlevbuild1_82
+  - first:
+      213: -212529882419933567
+    second: mainlevbuild1_83
+  - first:
+      213: 1770194758076863687
+    second: mainlevbuild1_84
+  - first:
+      213: 3230279812051406347
+    second: mainlevbuild1_85
+  - first:
+      213: -6802081713153928850
+    second: mainlevbuild1_86
+  - first:
+      213: -3568219581619485614
+    second: mainlevbuild1_87
+  - first:
+      213: -5557361706668500102
+    second: mainlevbuild1_88
+  - first:
+      213: -5424280647306073142
+    second: mainlevbuild1_89
+  - first:
+      213: 466596472566678377
+    second: mainlevbuild1_90
+  - first:
+      213: -5633366900506792759
+    second: mainlevbuild1_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mainlevbuild1_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 719
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd19dd58d216bdd80800000000000000
+      internalID: -8224873446314765857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 735
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8d30477606ff630800000000000000
+      internalID: 3962992194553633014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_2
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 735
+        width: 66
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9982ed732fd28b0800000000000000
+      internalID: -5175214075014505985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_3
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 735
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617d5ceb20b67eeb0800000000000000
+      internalID: -4690662827348338922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_4
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 719
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eef28c6c3db69130800000000000000
+      internalID: 3573251421581278946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_5
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 735
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71164c8f399b4170800000000000000
+      internalID: 8163787247754547578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_6
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 735
+        width: 66
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f17c8d9af278ed0800000000000000
+      internalID: -2411906668900704384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_7
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 735
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2cdc0d923db70a0800000000000000
+      internalID: -6882675428955405586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_8
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 719
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a93a5bf4e90dc60800000000000000
+      internalID: 7840941016439036546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_9
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 735
+        width: 66
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c06488cd59ee760800000000000000
+      internalID: 7489088004775349355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_10
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 687
+        width: 162
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378b821a8006047e0800000000000000
+      internalID: -1783319862258911117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_11
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 751
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d926e7cc8079581f0800000000000000
+      internalID: -1043261674620034403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_12
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 726
+        width: 162
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d5b861e4e51fc70800000000000000
+      internalID: 9003080819569024379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 671
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4871911cdf981e30800000000000000
+      internalID: 4474501997328955467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_14
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 655
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07356242176524b0800000000000000
+      internalID: -5465849244623227123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_15
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 655
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3588593990d603a0800000000000000
+      internalID: -6699438039156357829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_16
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 655
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d0b1796492a1ee0800000000000000
+      internalID: -1289672960128643814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_17
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 655
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49a78db1cc44f940800000000000000
+      internalID: 5328968654078323019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_18
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 655
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ec4d9089bd35f90800000000000000
+      internalID: -6965982752565571980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_19
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 591
+        width: 34
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7d1d42be049b390800000000000000
+      internalID: -7802133500763449377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_20
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 591
+        width: 34
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b943d4830830880800000000000000
+      internalID: -8645925880319403186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_21
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 591
+        width: 18
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49ea7071cc35a070800000000000000
+      internalID: 8116960704918645066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_22
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 591
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a5cd26b6cb9f370800000000000000
+      internalID: 8356917752968796761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_23
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 591
+        width: 34
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1373ca8a11c02e0800000000000000
+      internalID: -2158330705275833932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_24
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 642
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682460565e8dbfe10800000000000000
+      internalID: 2232616520046232198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_25
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 639
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e1f16102e79b370800000000000000
+      internalID: 8338834861328375387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_26
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 644
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d6c651f4eef79b0800000000000000
+      internalID: -5080079831221375690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_27
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 647
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f1dff4fc1fc8080800000000000000
+      internalID: -9183699667412771035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_28
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 639
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b303149b24514a60800000000000000
+      internalID: 7656493387651154869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_29
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 646
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d951734e55fc4c530800000000000000
+      internalID: 3874449547253454237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_30
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 639
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa2fa322110a5880800000000000000
+      internalID: -8621577359227671820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_31
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 647
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2d65e27e5767df0800000000000000
+      internalID: -182829099086589242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_32
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 591
+        width: 98
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cb768c1dc89fa80800000000000000
+      internalID: -8432553994636247972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_33
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 591
+        width: 162
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6312777cf00568f60800000000000000
+      internalID: 8036198613790433590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_34
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 591
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08ee72ba5c268eb0800000000000000
+      internalID: -4718034791570675700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_35
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 591
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bcaee3508677ed0800000000000000
+      internalID: -2416348303321281785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_36
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 591
+        width: 34
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2c495a807b1d690800000000000000
+      internalID: -7579075450122222882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_37
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 630
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec18aba1b34d09660800000000000000
+      internalID: 7390640338831573454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_38
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 624
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75080a15af066b740800000000000000
+      internalID: 5167424250681786455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_39
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 624
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e549c695f731dc620800000000000000
+      internalID: 2795912381349008478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_40
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 630
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b675aa5ada3948840800000000000000
+      internalID: 5225463841674647403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_41
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 614
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dedfc78096ac36d70800000000000000
+      internalID: 9035287829898132973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_42
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 608
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865420da1eee921d0800000000000000
+      internalID: -3374903792699816600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_43
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 608
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f62a93a198edb900800000000000000
+      internalID: 701972829152356081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_44
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 614
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0dcfce609ffdad50800000000000000
+      internalID: 6750332412297727242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_45
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 591
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e32a534ba8241f70800000000000000
+      internalID: 9156988658385560547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_46
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 591
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e14a3e72759da2b0800000000000000
+      internalID: -5571632845010877975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_47
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 591
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a9febcc4a563ba0800000000000000
+      internalID: -6109596558596007287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_48
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 591
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c407aaa72ea81b0800000000000000
+      internalID: -5653457365736862649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_49
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 591
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2233a9d6967f49d60800000000000000
+      internalID: 7896208078869771042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_50
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 591
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dec2e4c78a7b6710800000000000000
+      internalID: 1687577208922754775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_51
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 591
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cca767d938ea2360800000000000000
+      internalID: 7145779093901388993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_52
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 591
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f8854be1b742e00800000000000000
+      internalID: 1019074787497512806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_53
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 524
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b4997772164bca0800000000000000
+      internalID: -6002065581239874773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_54
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 527
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c957d3ea49d6e8490800000000000000
+      internalID: -7742130224057453156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_55
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 540
+        width: 66
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa2abddc280aa370800000000000000
+      internalID: 8334483049194072825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_56
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 527
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa8fb6c6697426f0800000000000000
+      internalID: -710309358889629012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_57
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 524
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632e0d5a089c56540800000000000000
+      internalID: 5000624515639730742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_58
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 540
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d21a8c20d34b4320800000000000000
+      internalID: 2543200975960281816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_59
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 525
+        width: 66
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131d321901c6cfb90800000000000000
+      internalID: -7206766485289316047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_60
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 540
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835c2bfa72bda86b0800000000000000
+      internalID: -5293177448522660552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_61
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 509
+        width: 34
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f326970ff741038d0800000000000000
+      internalID: -2868770422907116993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_62
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 500
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68ec4104a9cf6580800000000000000
+      internalID: -8831618638016616341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_63
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 500
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd78cfd4bb085ba0800000000000000
+      internalID: -6100112823796859434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_64
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 509
+        width: 34
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc81c46005786aee0800000000000000
+      internalID: -1250163068775950133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_65
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 491
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c98598d291a8e000800000000000000
+      internalID: 65479846667848133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_66
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 491
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63e6ada75db7e340800000000000000
+      internalID: 4893087704434533230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_67
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 447
+        width: 104
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd68321305357a4d0800000000000000
+      internalID: -3123436212671248677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_68
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 447
+        width: 104
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24a977e71480ad50800000000000000
+      internalID: 6746537480003626029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_69
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 399
+        width: 258
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b067a9189d7395930800000000000000
+      internalID: 4132395540410955275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_70
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 399
+        width: 149
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65923acc127d6670800000000000000
+      internalID: 8533602336913921390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_71
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 399
+        width: 89
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a56ec5ca1151910800000000000000
+      internalID: 1807370257449769483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_72
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 399
+        width: 104
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ccba860a9835cd0800000000000000
+      internalID: -2570559640254559088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_73
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 399
+        width: 104
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a21d8f637be7c70800000000000000
+      internalID: 8970808954499181171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_74
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 399
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af19ca25624363e40800000000000000
+      internalID: 5635749322901197306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_75
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 399
+        width: 89
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6a7a2f162ae87f0800000000000000
+      internalID: -608370358081837366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_76
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 335
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db2d61cdf585d010800000000000000
+      internalID: 1213022999564594131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_77
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 288
+        width: 44
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572555edabc2aa1f0800000000000000
+      internalID: -1032963983422434699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_78
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 111
+        width: 82
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963601c41055b6040800000000000000
+      internalID: 4641897304994898793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_79
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 274
+        width: 50
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ceefe9041ed5080800000000000000
+      internalID: -9196947196359021435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_80
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 274
+        width: 50
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1cd904f42959ca0800000000000000
+      internalID: -6010737258571906567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_81
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 111
+        width: 82
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d02cfc32f9f43d0800000000000000
+      internalID: -3220180232388342416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_82
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 288
+        width: 44
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94701fe1312f13050800000000000000
+      internalID: 5778665960830469961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_83
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 118
+        width: 64
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e443ea231fc0df0800000000000000
+      internalID: -212529882419933567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_84
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 115
+        width: 34
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c41e6ae0cef09810800000000000000
+      internalID: 1770194758076863687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_85
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 115
+        width: 34
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e8072df5244dc20800000000000000
+      internalID: 3230279812051406347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_86
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 118
+        width: 64
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61974a88b62a91a0800000000000000
+      internalID: -6802081713153928850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_87
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 0
+        width: 258
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2544afc12332b7ec0800000000000000
+      internalID: -3568219581619485614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_88
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 17
+        width: 149
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b5aa1d8f840e2b0800000000000000
+      internalID: -5557361706668500102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_89
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 37
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbab478d7519b4b0800000000000000
+      internalID: -5424280647306073142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_90
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 47
+        width: 89
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96389c8050fa97600800000000000000
+      internalID: 466596472566678377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mainlevbuild1_91
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 30
+        width: 89
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc69dd96a242d1b0800000000000000
+      internalID: -5633366900506792759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mainlevbuild1_0: -8224873446314765857
+      mainlevbuild1_1: 3962992194553633014
+      mainlevbuild1_10: -1783319862258911117
+      mainlevbuild1_11: -1043261674620034403
+      mainlevbuild1_12: 9003080819569024379
+      mainlevbuild1_13: 4474501997328955467
+      mainlevbuild1_14: -5465849244623227123
+      mainlevbuild1_15: -6699438039156357829
+      mainlevbuild1_16: -1289672960128643814
+      mainlevbuild1_17: 5328968654078323019
+      mainlevbuild1_18: -6965982752565571980
+      mainlevbuild1_19: -7802133500763449377
+      mainlevbuild1_2: -5175214075014505985
+      mainlevbuild1_20: -8645925880319403186
+      mainlevbuild1_21: 8116960704918645066
+      mainlevbuild1_22: 8356917752968796761
+      mainlevbuild1_23: -2158330705275833932
+      mainlevbuild1_24: 2232616520046232198
+      mainlevbuild1_25: 8338834861328375387
+      mainlevbuild1_26: -5080079831221375690
+      mainlevbuild1_27: -9183699667412771035
+      mainlevbuild1_28: 7656493387651154869
+      mainlevbuild1_29: 3874449547253454237
+      mainlevbuild1_3: -4690662827348338922
+      mainlevbuild1_30: -8621577359227671820
+      mainlevbuild1_31: -182829099086589242
+      mainlevbuild1_32: -8432553994636247972
+      mainlevbuild1_33: 8036198613790433590
+      mainlevbuild1_34: -4718034791570675700
+      mainlevbuild1_35: -2416348303321281785
+      mainlevbuild1_36: -7579075450122222882
+      mainlevbuild1_37: 7390640338831573454
+      mainlevbuild1_38: 5167424250681786455
+      mainlevbuild1_39: 2795912381349008478
+      mainlevbuild1_4: 3573251421581278946
+      mainlevbuild1_40: 5225463841674647403
+      mainlevbuild1_41: 9035287829898132973
+      mainlevbuild1_42: -3374903792699816600
+      mainlevbuild1_43: 701972829152356081
+      mainlevbuild1_44: 6750332412297727242
+      mainlevbuild1_45: 9156988658385560547
+      mainlevbuild1_46: -5571632845010877975
+      mainlevbuild1_47: -6109596558596007287
+      mainlevbuild1_48: -5653457365736862649
+      mainlevbuild1_49: 7896208078869771042
+      mainlevbuild1_5: 8163787247754547578
+      mainlevbuild1_50: 1687577208922754775
+      mainlevbuild1_51: 7145779093901388993
+      mainlevbuild1_52: 1019074787497512806
+      mainlevbuild1_53: -6002065581239874773
+      mainlevbuild1_54: -7742130224057453156
+      mainlevbuild1_55: 8334483049194072825
+      mainlevbuild1_56: -710309358889629012
+      mainlevbuild1_57: 5000624515639730742
+      mainlevbuild1_58: 2543200975960281816
+      mainlevbuild1_59: -7206766485289316047
+      mainlevbuild1_6: -2411906668900704384
+      mainlevbuild1_60: -5293177448522660552
+      mainlevbuild1_61: -2868770422907116993
+      mainlevbuild1_62: -8831618638016616341
+      mainlevbuild1_63: -6100112823796859434
+      mainlevbuild1_64: -1250163068775950133
+      mainlevbuild1_65: 65479846667848133
+      mainlevbuild1_66: 4893087704434533230
+      mainlevbuild1_67: -3123436212671248677
+      mainlevbuild1_68: 6746537480003626029
+      mainlevbuild1_69: 4132395540410955275
+      mainlevbuild1_7: -6882675428955405586
+      mainlevbuild1_70: 8533602336913921390
+      mainlevbuild1_71: 1807370257449769483
+      mainlevbuild1_72: -2570559640254559088
+      mainlevbuild1_73: 8970808954499181171
+      mainlevbuild1_74: 5635749322901197306
+      mainlevbuild1_75: -608370358081837366
+      mainlevbuild1_76: 1213022999564594131
+      mainlevbuild1_77: -1032963983422434699
+      mainlevbuild1_78: 4641897304994898793
+      mainlevbuild1_79: -9196947196359021435
+      mainlevbuild1_8: 7840941016439036546
+      mainlevbuild1_80: -6010737258571906567
+      mainlevbuild1_81: -3220180232388342416
+      mainlevbuild1_82: 5778665960830469961
+      mainlevbuild1_83: -212529882419933567
+      mainlevbuild1_84: 1770194758076863687
+      mainlevbuild1_85: 3230279812051406347
+      mainlevbuild1_86: -6802081713153928850
+      mainlevbuild1_87: -3568219581619485614
+      mainlevbuild1_88: -5557361706668500102
+      mainlevbuild1_89: -5424280647306073142
+      mainlevbuild1_9: 7489088004775349355
+      mainlevbuild1_90: 466596472566678377
+      mainlevbuild1_91: -5633366900506792759
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

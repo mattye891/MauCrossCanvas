@@ -1,24 +1,72 @@
+using System.Collections;
 using UnityEngine;
+
 
 public class PlayerHealth : MonoBehaviour
 {
-    public int maxHealth = 100;
-    public int health;
-    public GameManager gameManager; // drag the GameManager object into the Inspector for this
-
+    public float maxHealth = 20;
+    public float health;
+    public GameManager GM; // drag the GameManager object into the Inspector for this
+    public bool isInvincible = false;
+    public float iFrameTime;
+    private float iDeltaTime;
+    public SpriteRenderer SP;
+    
     void Start()
     {
-        health = maxHealth;
+        GM = GameObject.FindGameObjectWithTag("Manager").GetComponent<GameManager>();
+        SP = GetComponent<SpriteRenderer>();
+        //GM.pHealth = maxHealth;
+        iDeltaTime = iFrameTime / 10;
     }
 
     public void TakeDamage(int amount)
     {
-        health -= amount;
-        Debug.Log("Player health: " + health);
+        if (isInvincible) return;
 
-        if (health <= 0)
+        
+        GM.pHealth -= amount;
+        GM.SetHealth(GM.pHealth);
+
+        if (GM.pHealth <= 0)
         {
-            gameManager.GameOver();
+            GM.GameOver();
         }
+
+
+        StartCoroutine(InvincibilityFrames());
+
+       
+        
+        
+        //Debug.Log("Player health: " + health);
+
+        
+    }
+
+    IEnumerator InvincibilityFrames()
+    {
+        //do the flashing hit effect thing
+        Color currentColor = SP.color;
+        isInvincible = true;
+        for (float t = 0; t < iFrameTime; t += iDeltaTime)
+        {
+            
+            if (currentColor.a == 1)
+            {
+                currentColor.a = .5f;
+                SP.color = currentColor;
+            }
+            else
+            {
+                currentColor.a = 1;
+                SP.color = currentColor;
+            }
+            yield return new WaitForSeconds(iDeltaTime);
+        }
+        
+        isInvincible = false;
+        currentColor.a = 1;
+        SP.color = currentColor;
     }
 }

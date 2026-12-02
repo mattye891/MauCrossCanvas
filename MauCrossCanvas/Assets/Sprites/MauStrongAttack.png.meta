@@ -1,0 +1,449 @@
+fileFormatVersion: 2
+guid: 9e5e9d6f766a4264c87ae53f27829e7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 656554061066197565
+    second: MauStrongAttack_0
+  - first:
+      213: 5605531791988525586
+    second: MauStrongAttack_1
+  - first:
+      213: 5083659263051549220
+    second: MauStrongAttack_2
+  - first:
+      213: 1604884331804836536
+    second: MauStrongAttack_3
+  - first:
+      213: -5823434229810517403
+    second: MauStrongAttack_4
+  - first:
+      213: -5532181047303817583
+    second: MauStrongAttack_5
+  - first:
+      213: -7073095766144190569
+    second: MauStrongAttack_6
+  - first:
+      213: -4322658923717079761
+    second: MauStrongAttack_7
+  - first:
+      213: -1517708703929988025
+    second: MauStrongAttack_8
+  - first:
+      213: 5684691494142288272
+    second: MauStrongAttack_9
+  - first:
+      213: -2896670941700475325
+    second: MauStrongAttack_10
+  - first:
+      213: -461773148627288792
+    second: MauStrongAttack_11
+  - first:
+      213: -4220837096779976350
+    second: MauStrongAttack_12
+  - first:
+      213: -4274834307887511726
+    second: MauStrongAttack_13
+  - first:
+      213: 5011068273308790200
+    second: MauStrongAttack_14
+  - first:
+      213: -2530819235936303922
+    second: MauStrongAttack_15
+  - first:
+      213: -2110999667871960099
+    second: MauStrongAttack_16
+  - first:
+      213: 5433640141003025410
+    second: MauStrongAttack_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 2048
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MauStrongAttack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1740
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ad0b1a07c8c1900800000000000000
+      internalID: 656554061066197565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_1
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1740
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a82a62779dacd40800000000000000
+      internalID: 5605531791988525586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_2
+      rect:
+        serializedVersion: 2
+        x: 2158
+        y: 1740
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42acf455a29cc8640800000000000000
+      internalID: 5083659263051549220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_3
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 1740
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b241d6fbc1b54610800000000000000
+      internalID: 1604884331804836536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 870
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a2b4ffb610f2fa0800000000000000
+      internalID: -5823434229810517403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_5
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 870
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196be42f5aeb933b0800000000000000
+      internalID: -5532181047303817583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_6
+      rect:
+        serializedVersion: 2
+        x: 2158
+        y: 870
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797f7a420e057dd90800000000000000
+      internalID: -7073095766144190569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_7
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 870
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2dcbae7c94d204c0800000000000000
+      internalID: -4322658923717079761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c0cb599f300fae0800000000000000
+      internalID: -1517708703929988025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_9
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 0
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091290e8bc414ee40800000000000000
+      internalID: 5684691494142288272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_10
+      rect:
+        serializedVersion: 2
+        x: 2158
+        y: 0
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3463fb03025fcc7d0800000000000000
+      internalID: -2896670941700475325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MauStrongAttack_11
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 0
+        width: 1079
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82db14594c37799f0800000000000000
+      internalID: -461773148627288792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9336f3665efb9974d834e5c9feab15ae
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":1079.0,"y":870.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      MauStrongAttack_0: 656554061066197565
+      MauStrongAttack_1: 5605531791988525586
+      MauStrongAttack_10: -2896670941700475325
+      MauStrongAttack_11: -461773148627288792
+      MauStrongAttack_2: 5083659263051549220
+      MauStrongAttack_3: 1604884331804836536
+      MauStrongAttack_4: -5823434229810517403
+      MauStrongAttack_5: -5532181047303817583
+      MauStrongAttack_6: -7073095766144190569
+      MauStrongAttack_7: -4322658923717079761
+      MauStrongAttack_8: -1517708703929988025
+      MauStrongAttack_9: 5684691494142288272
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
