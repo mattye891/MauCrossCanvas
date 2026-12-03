@@ -776,6 +776,7 @@ GameObject:
   m_Component:
   - component: {fileID: 194008562}
   - component: {fileID: 194008563}
+  - component: {fileID: 194008564}
   m_Layer: 0
   m_Name: LightDamage
   m_TagString: Untagged
@@ -828,7 +829,7 @@ PolygonCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -851,6 +852,21 @@ PolygonCollider2D:
       - {x: 0.59323364, y: 0.63168746}
       - {x: 0.111144364, y: 1.2798169}
   m_UseDelaunayMesh: 1
+--- !u!114 &194008564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194008561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9773058f382916043afa999b76249710, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TakeDamage
+  damage: 2
+  compareEnemy: Enemy
+  enemyTakeDamage: {fileID: 0}
 --- !u!1 &212462219
 GameObject:
   m_ObjectHideFlags: 0
@@ -2099,6 +2115,7 @@ GameObject:
   m_Component:
   - component: {fileID: 347504323}
   - component: {fileID: 347504324}
+  - component: {fileID: 347504325}
   m_Layer: 0
   m_Name: HeavyDamage
   m_TagString: Untagged
@@ -2151,7 +2168,7 @@ PolygonCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -2174,6 +2191,21 @@ PolygonCollider2D:
       - {x: -0.50895965, y: -1.0526607}
       - {x: -0.81441355, y: -0.5480499}
   m_UseDelaunayMesh: 1
+--- !u!114 &347504325
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 347504322}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9773058f382916043afa999b76249710, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TakeDamage
+  damage: 5
+  compareEnemy: Enemy
+  enemyTakeDamage: {fileID: 0}
 --- !u!1 &367675834
 GameObject:
   m_ObjectHideFlags: 0
@@ -10827,6 +10859,7 @@ GameObject:
   m_Component:
   - component: {fileID: 877085765}
   - component: {fileID: 877085766}
+  - component: {fileID: 877085767}
   m_Layer: 0
   m_Name: Breath
   m_TagString: Untagged
@@ -10881,7 +10914,7 @@ PolygonCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -10902,6 +10935,21 @@ PolygonCollider2D:
       - {x: 0.23303638, y: -0.092681885}
       - {x: 0.4119115, y: -0.16828614}
   m_UseDelaunayMesh: 1
+--- !u!114 &877085767
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 877085764}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9773058f382916043afa999b76249710, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TakeDamage
+  damage: 5
+  compareEnemy: Enemy
+  enemyTakeDamage: {fileID: 0}
 --- !u!1 &946916464
 GameObject:
   m_ObjectHideFlags: 0
@@ -11011,6 +11059,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDamage
   damage: 2
+--- !u!114 &999934204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 999934192}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba1468c0d52c1b48890169683c523e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  maxHealth: 20
+  health: 0
+  GM: {fileID: 0}
+  isInvincible: 0
+  iFrameTime: 0
+  SP: {fileID: 0}
 --- !u!1 &1015996902
 GameObject:
   m_ObjectHideFlags: 0
@@ -11270,6 +11336,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27cff2e33115c264fbff6a4405e42696, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PitMonsterUpdated
+--- !u!114 &1202759102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 689082260}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba1468c0d52c1b48890169683c523e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyTakeDamage
+  maxHealth: 20
+  health: 0
+  GM: {fileID: 0}
+  isInvincible: 0
+  iFrameTime: 0
+  SP: {fileID: 0}
 --- !u!1 &1296682299
 GameObject:
   m_ObjectHideFlags: 0
@@ -16941,7 +17025,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5634590068180844931, guid: 15e16c2020319f84a891f309c5c524f5, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5899697532371568737, guid: 15e16c2020319f84a891f309c5c524f5, type: 3}
       propertyPath: m_Constraints
@@ -17002,6 +17086,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5634590068180844931, guid: 15e16c2020319f84a891f309c5c524f5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 999934198}
+    - targetCorrespondingSourceObject: {fileID: 5634590068180844931, guid: 15e16c2020319f84a891f309c5c524f5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 999934204}
   m_SourcePrefab: {fileID: 100100000, guid: 15e16c2020319f84a891f309c5c524f5, type: 3}
 --- !u!1001 &7660021177315123021
 PrefabInstance:
@@ -17021,7 +17108,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 475444199525850482, guid: 848deb6262319014092f470e3f833c61, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1826685598687579709, guid: 848deb6262319014092f470e3f833c61, type: 3}
       propertyPath: m_Layer
@@ -17098,6 +17185,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 475444199525850482, guid: 848deb6262319014092f470e3f833c61, type: 3}
       insertIndex: -1
       addedObject: {fileID: 515768815}
+    - targetCorrespondingSourceObject: {fileID: 475444199525850482, guid: 848deb6262319014092f470e3f833c61, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1202759102}
   m_SourcePrefab: {fileID: 100100000, guid: 848deb6262319014092f470e3f833c61, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
